@@ -1,0 +1,1 @@
+# Blind-people-alert-managment-system
